@@ -8,6 +8,10 @@ downloads the pinned source over HTTPS and checks its SHA-256. The default
 `distfiles` directory is root-owned in an installed tree; unprivileged users
 can set `DISTDIR` to a directory they own.
 
+
+The companion lfs-gha-proxmox project builds systemd LFS images for Proxmox
+and bootstraps a pinned ports tree for OpenSSH setup. [lfs-gha-proxmox](https://github.com/numberformat/lfs-gha-proxmox)
+
 ```sh
 cd /usr/ports/security/openssh
 make fetch    # only if the source archive is not already present
